@@ -28,7 +28,7 @@ frontend/*.tsbuildinfo
 frontend/next-env.d.ts
 
 # Large assets or temporary data
-data/processed/
+data/
 backend/assets/temp/
 
 # Artifacts & Brain logs
